@@ -1,0 +1,11 @@
+{
+  "name": "prepush-verify-mailer",
+  "owner": { "name": "Hyo-gyeong" },
+  "plugins": [
+    {
+      "name": "prepush-verify-mailer",
+      "source": "./",
+      "description": "git push 전에 비밀 유출·문법·테스트를 검증하고 결과를 Gmail로 알려 주는 훅"
+    }
+  ]
+}
