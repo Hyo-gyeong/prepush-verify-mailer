@@ -1,0 +1,6 @@
+{
+  "name": "prepush-verify-mailer",
+  "version": "0.1.0",
+  "description": "git push 전에 비밀 유출·문법·테스트를 검증하고 결과를 Gmail로 알려 주는 훅",
+  "author": { "name": "Hyo-gyeong" }
+}
